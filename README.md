@@ -10,8 +10,8 @@ Research Work: Skin Cancer Detection.
     <td>Rakin Sad Aftab, Sultanul Arifeen Hamim, Mir Maruf Ahmed, S M Abdullah Shafi, Md. Mazid-Ul-Haque</td>
   </tr>
   <tr>
-    <th>Corresponding Email</th>
-    <td>rakinsadaftab@gmail.com</td>
+    <th>Corresponding Author</th>
+    <td><a href="https://github.com/aftabrakinsad">Contact via GitHub</a></td>
   </tr>
   <tr>
     <th>Conference</th>
